@@ -1,73 +1,73 @@
 {
- "updated_at": "2026-11-28 07:54",
- "date": "2026-11-28",
+ "updated_at": "2026-11-29 06:52",
+ "date": "2026-11-29",
  "user": "ha_03ru_01",
  "nickname": "長屋晴太 | はる🌎🎮[ゲームプログラマー志望]",
  "tracking_since": "2026-10-21",
  "kpi": {
-  "followers": 433,
-  "followers_1d": 10,
-  "followers_7d": 28,
-  "followers_30d": 96,
-  "total_likes": 5046,
-  "likes_1d": 44,
-  "likes_7d": 291,
+  "followers": 434,
+  "followers_1d": 1,
+  "followers_7d": 26,
+  "followers_30d": 88,
+  "total_likes": 5080,
+  "likes_1d": 34,
+  "likes_7d": 288,
   "notes": 288,
   "posts_7d": 5,
-  "total_comments": 183,
-  "avg_likes": 17.5
+  "total_comments": 184,
+  "avg_likes": 17.6
  },
  "top_gainers_1d": [
   {
+   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
+   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
+   "gain": 14
+  },
+  {
    "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
    "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
-   "gain": 12
-  },
-  {
-   "title": "Unityで3DアクションRPGを約1か月で完成させた｜3Dゲーム10本チャレンジ6本目『EMBER FALL』 はる日記#284",
-   "url": "https://note.com/ha_03ru_01/n/neb069b0e8834",
-   "gain": 6
-  },
-  {
-   "title": "noteを280本書いて分かった、スキ10の記事とスキ300の記事の違い はる日記#281",
-   "url": "https://note.com/ha_03ru_01/n/n411d3de4f7d9",
-   "gain": 2
+   "gain": 5
   },
   {
    "title": "長屋晴太｜ゲームプログラマー志望のポートフォリオ【28卒】",
    "url": "https://note.com/ha_03ru_01/n/n831889094d62",
+   "gain": 3
+  },
+  {
+   "title": "Unityで3DアクションRPGを約1か月で完成させた｜3Dゲーム10本チャレンジ6本目『EMBER FALL』 はる日記#284",
+   "url": "https://note.com/ha_03ru_01/n/neb069b0e8834",
    "gain": 2
   },
   {
    "title": "noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282",
    "url": "https://note.com/ha_03ru_01/n/n0c152926b75a",
-   "gain": 1
+   "gain": 2
   }
  ],
  "top_gainers_7d": [
   {
-   "title": "noteを280本書いて分かった、スキ10の記事とスキ300の記事の違い はる日記#281",
-   "url": "https://note.com/ha_03ru_01/n/n411d3de4f7d9",
-   "gain": 53
-  },
-  {
    "title": "noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282",
    "url": "https://note.com/ha_03ru_01/n/n0c152926b75a",
+   "gain": 39
+  },
+  {
+   "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
+   "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
+   "gain": 37
+  },
+  {
+   "title": "noteを280本書いて分かった、スキ10の記事とスキ300の記事の違い はる日記#281",
+   "url": "https://note.com/ha_03ru_01/n/n411d3de4f7d9",
    "gain": 37
   },
   {
    "title": "Unityで3DアクションRPGを約1か月で完成させた｜3Dゲーム10本チャレンジ6本目『EMBER FALL』 はる日記#284",
    "url": "https://note.com/ha_03ru_01/n/neb069b0e8834",
-   "gain": 34
+   "gain": 36
   },
   {
-   "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
-   "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
-   "gain": 32
-  },
-  {
-   "title": "長屋晴太｜ゲームプログラマー志望のポートフォリオ【28卒】",
-   "url": "https://note.com/ha_03ru_01/n/n831889094d62",
+   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
+   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
    "gain": 31
   }
  ],
@@ -75,14 +75,14 @@
   {
    "name": "イベント・日常",
    "count": 85,
-   "avg_likes": 25.6,
+   "avg_likes": 25.8,
    "median_likes": 21,
    "low_sample": false
   },
   {
    "name": "就活・学び",
    "count": 23,
-   "avg_likes": 16.4,
+   "avg_likes": 17.1,
    "median_likes": 11,
    "low_sample": false
   },
@@ -119,28 +119,28 @@
   {
    "name": "水",
    "count": 51,
-   "avg_likes": 14.8,
+   "avg_likes": 14.9,
    "median_likes": 9,
    "low_sample": false
   },
   {
    "name": "木",
    "count": 49,
-   "avg_likes": 19.4,
+   "avg_likes": 19.5,
    "median_likes": 11,
    "low_sample": false
   },
   {
    "name": "金",
    "count": 51,
-   "avg_likes": 15.5,
+   "avg_likes": 15.8,
    "median_likes": 14,
    "low_sample": false
   },
   {
    "name": "土",
    "count": 27,
-   "avg_likes": 30.2,
+   "avg_likes": 30.3,
    "median_likes": 16,
    "low_sample": false
   },
@@ -156,14 +156,14 @@
   {
    "name": "朝 5-11時",
    "count": 150,
-   "avg_likes": 18.0,
+   "avg_likes": 18.2,
    "median_likes": 16.0,
    "low_sample": false
   },
   {
    "name": "昼 11-17時",
    "count": 99,
-   "avg_likes": 17.7,
+   "avg_likes": 17.8,
    "median_likes": 9,
    "low_sample": false
   },
@@ -461,21 +461,27 @@
    "followers_delta": 10,
    "magazine_added": 483,
    "posts": 0
+  },
+  {
+   "date": "2026-11-29",
+   "followers_delta": 1,
+   "magazine_added": 455,
+   "posts": 0
   }
  ],
  "magazine": {
   "key": "mbede04c37bef",
   "name": "ゲームクリエイターズマガジン",
-  "notes": 28829,
+  "notes": 29284,
   "tracking_since": "2026-11-18",
-  "added_1d": 483,
+  "added_1d": 455,
   "week": {
-   "added": 3654,
+   "added": 3727,
    "days": 7
   },
   "correlation": {
    "r": null,
-   "n": 10,
+   "n": 11,
    "min_days": 14,
    "status": "insufficient"
   }
@@ -493,11 +499,11 @@
    "magazines": [
     "就活・成長 / CAREER"
    ],
-   "likes": 17,
+   "likes": 31,
    "comments": 4,
-   "gain_1d": null,
-   "gain_7d": 17,
-   "likes_per_day": 8.5,
+   "gain_1d": 14,
+   "gain_7d": 31,
+   "likes_per_day": 10.33,
    "band": "朝 5-11時"
   },
   {
@@ -512,11 +518,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 32,
+   "likes": 37,
    "comments": 0,
-   "gain_1d": 12,
-   "gain_7d": 32,
-   "likes_per_day": 10.67,
+   "gain_1d": 5,
+   "gain_7d": 37,
+   "likes_per_day": 9.25,
    "band": "朝 5-11時"
   },
   {
@@ -532,11 +538,11 @@
     "【🎮 制作ゲーム一覧】",
     "開発・制作 / DEVELOPMENT"
    ],
-   "likes": 34,
+   "likes": 36,
    "comments": 0,
-   "gain_1d": 6,
-   "gain_7d": 34,
-   "likes_per_day": 8.5,
+   "gain_1d": 2,
+   "gain_7d": 36,
+   "likes_per_day": 7.2,
    "band": "朝 5-11時"
   },
   {
@@ -551,11 +557,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 21,
+   "likes": 22,
    "comments": 2,
-   "gain_1d": 0,
-   "gain_7d": 21,
-   "likes_per_day": 4.2,
+   "gain_1d": 1,
+   "gain_7d": 22,
+   "likes_per_day": 3.67,
    "band": "朝 5-11時"
   },
   {
@@ -570,11 +576,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 37,
+   "likes": 39,
    "comments": 6,
-   "gain_1d": 1,
-   "gain_7d": 37,
-   "likes_per_day": 6.17,
+   "gain_1d": 2,
+   "gain_7d": 39,
+   "likes_per_day": 5.57,
    "band": "朝 5-11時"
   },
   {
@@ -589,11 +595,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 73,
+   "likes": 75,
    "comments": 3,
    "gain_1d": 2,
-   "gain_7d": 53,
-   "likes_per_day": 8.11,
+   "gain_7d": 37,
+   "likes_per_day": 7.5,
    "band": "朝 5-11時"
   },
   {
@@ -608,11 +614,11 @@
    "magazines": [
     "就活・成長 / CAREER"
    ],
-   "likes": 66,
+   "likes": 67,
    "comments": 6,
    "gain_1d": 1,
-   "gain_7d": 29,
-   "likes_per_day": 6.6,
+   "gain_7d": 20,
+   "likes_per_day": 6.09,
    "band": "朝 5-11時"
   },
   {
@@ -627,11 +633,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 20,
+   "likes": 21,
    "comments": 0,
-   "gain_1d": 0,
+   "gain_1d": 1,
    "gain_7d": 5,
-   "likes_per_day": 1.82,
+   "likes_per_day": 1.75,
    "band": "朝 5-11時"
   },
   {
@@ -646,11 +652,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 37,
+   "likes": 38,
    "comments": 0,
    "gain_1d": 1,
-   "gain_7d": 5,
-   "likes_per_day": 2.85,
+   "gain_7d": 6,
+   "likes_per_day": 2.71,
    "band": "昼 11-17時"
   },
   {
@@ -669,7 +675,7 @@
    "comments": 1,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 3.0,
+   "likes_per_day": 2.83,
    "band": "朝 5-11時"
   },
   {
@@ -684,11 +690,11 @@
    "magazines": [
     "開発・制作 / DEVELOPMENT"
    ],
-   "likes": 60,
+   "likes": 61,
    "comments": 3,
-   "gain_1d": 0,
-   "gain_7d": 1,
-   "likes_per_day": 3.16,
+   "gain_1d": 1,
+   "gain_7d": 2,
+   "likes_per_day": 3.05,
    "band": "昼 11-17時"
   },
   {
@@ -703,11 +709,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 108,
+   "likes": 109,
    "comments": 10,
    "gain_1d": 1,
    "gain_7d": 4,
-   "likes_per_day": 3.48,
+   "likes_per_day": 3.41,
    "band": "朝 5-11時"
   },
   {
@@ -724,9 +730,9 @@
    ],
    "likes": 93,
    "comments": 10,
-   "gain_1d": 1,
+   "gain_1d": 0,
    "gain_7d": 2,
-   "likes_per_day": 2.91,
+   "likes_per_day": 2.82,
    "band": "昼 11-17時"
   },
   {
@@ -745,7 +751,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 2,
-   "likes_per_day": 1.25,
+   "likes_per_day": 1.22,
    "band": "朝 5-11時"
   },
   {
@@ -764,7 +770,7 @@
    "comments": 1,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.76,
+   "likes_per_day": 0.74,
    "band": "朝 5-11時"
   },
   {
@@ -783,7 +789,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.97,
+   "likes_per_day": 0.95,
    "band": "朝 5-11時"
   },
   {
@@ -802,7 +808,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.77,
+   "likes_per_day": 0.75,
    "band": "朝 5-11時"
   },
   {
@@ -821,7 +827,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.78,
+   "likes_per_day": 0.76,
    "band": "朝 5-11時"
   },
   {
@@ -840,7 +846,7 @@
    "comments": 8,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.95,
+   "likes_per_day": 0.93,
    "band": "朝 5-11時"
   },
   {
@@ -858,8 +864,8 @@
    "likes": 26,
    "comments": 0,
    "gain_1d": 0,
-   "gain_7d": 2,
-   "likes_per_day": 0.6,
+   "gain_7d": 1,
+   "likes_per_day": 0.59,
    "band": "昼 11-17時"
   },
   {
@@ -877,8 +883,8 @@
    "likes": 27,
    "comments": 0,
    "gain_1d": 0,
-   "gain_7d": 1,
-   "likes_per_day": 0.61,
+   "gain_7d": 0,
+   "likes_per_day": 0.6,
    "band": "朝 5-11時"
   },
   {
@@ -897,7 +903,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.51,
+   "likes_per_day": 0.5,
    "band": "深夜 22-5時"
   },
   {
@@ -917,7 +923,7 @@
    "comments": 3,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.54,
+   "likes_per_day": 0.53,
    "band": "朝 5-11時"
   },
   {
@@ -937,7 +943,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.68,
+   "likes_per_day": 0.67,
    "band": "深夜 22-5時"
   },
   {
@@ -956,7 +962,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.62,
+   "likes_per_day": 0.61,
    "band": "朝 5-11時"
   },
   {
@@ -975,7 +981,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.53,
+   "likes_per_day": 0.52,
    "band": "朝 5-11時"
   },
   {
@@ -995,7 +1001,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.6,
+   "likes_per_day": 0.59,
    "band": "昼 11-17時"
   },
   {
@@ -1015,7 +1021,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.5,
+   "likes_per_day": 0.49,
    "band": "朝 5-11時"
   },
   {
@@ -1035,7 +1041,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.71,
+   "likes_per_day": 0.69,
    "band": "朝 5-11時"
   },
   {
@@ -1054,7 +1060,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.44,
+   "likes_per_day": 0.43,
    "band": "朝 5-11時"
   },
   {
@@ -1073,7 +1079,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.53,
+   "likes_per_day": 0.52,
    "band": "朝 5-11時"
   },
   {
@@ -1092,7 +1098,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.41,
+   "likes_per_day": 0.4,
    "band": "深夜 22-5時"
   },
   {
@@ -1111,7 +1117,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.51,
+   "likes_per_day": 0.5,
    "band": "朝 5-11時"
   },
   {
@@ -1130,7 +1136,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.93,
+   "likes_per_day": 0.91,
    "band": "昼 11-17時"
   },
   {
@@ -1149,7 +1155,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.44,
+   "likes_per_day": 0.43,
    "band": "朝 5-11時"
   },
   {
@@ -1168,7 +1174,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.6,
+   "likes_per_day": 0.59,
    "band": "朝 5-11時"
   },
   {
@@ -1187,7 +1193,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.66,
+   "likes_per_day": 0.65,
    "band": "昼 11-17時"
   },
   {
@@ -1245,7 +1251,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.42,
+   "likes_per_day": 0.41,
    "band": "朝 5-11時"
   },
   {
@@ -1302,7 +1308,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.37,
+   "likes_per_day": 0.36,
    "band": "朝 5-11時"
   },
   {
@@ -1321,7 +1327,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.55,
+   "likes_per_day": 0.54,
    "band": "朝 5-11時"
   },
   {
@@ -1340,7 +1346,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.96,
+   "likes_per_day": 0.94,
    "band": "昼 11-17時"
   },
   {
@@ -1379,7 +1385,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.01,
+   "likes_per_day": 1.0,
    "band": "昼 11-17時"
   },
   {
@@ -1436,7 +1442,7 @@
    "comments": 4,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 1.82,
+   "likes_per_day": 1.8,
    "band": "深夜 22-5時"
   },
   {
@@ -1455,7 +1461,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.41,
+   "likes_per_day": 0.4,
    "band": "深夜 22-5時"
   },
   {
@@ -1493,7 +1499,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.21,
+   "likes_per_day": 0.2,
    "band": "朝 5-11時"
   },
   {
@@ -1512,7 +1518,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.18,
+   "likes_per_day": 0.17,
    "band": "朝 5-11時"
   },
   {
@@ -1588,7 +1594,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.39,
+   "likes_per_day": 0.38,
    "band": "朝 5-11時"
   },
   {
@@ -1607,7 +1613,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.19,
+   "likes_per_day": 0.18,
    "band": "朝 5-11時"
   },
   {
@@ -1797,7 +1803,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.17,
+   "likes_per_day": 0.16,
    "band": "朝 5-11時"
   },
   {
@@ -1892,7 +1898,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.28,
+   "likes_per_day": 0.27,
    "band": "昼 11-17時"
   },
   {
@@ -1911,7 +1917,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.25,
+   "likes_per_day": 0.24,
    "band": "朝 5-11時"
   },
   {
@@ -2101,7 +2107,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.12,
+   "likes_per_day": 0.11,
    "band": "朝 5-11時"
   },
   {
@@ -2196,7 +2202,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.36,
+   "likes_per_day": 0.35,
    "band": "朝 5-11時"
   },
   {
@@ -2254,7 +2260,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.12,
+   "likes_per_day": 0.11,
    "band": "朝 5-11時"
   },
   {
@@ -2273,7 +2279,7 @@
    "likes": 18,
    "comments": 0,
    "gain_1d": 0,
-   "gain_7d": 1,
+   "gain_7d": 0,
    "likes_per_day": 0.15,
    "band": "朝 5-11時"
   },
@@ -2312,7 +2318,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.27,
+   "likes_per_day": 0.26,
    "band": "朝 5-11時"
   },
   {
@@ -2331,7 +2337,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.14,
+   "likes_per_day": 0.13,
    "band": "深夜 22-5時"
   },
   {
@@ -2350,7 +2356,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.21,
+   "likes_per_day": 0.2,
    "band": "朝 5-11時"
   },
   {
@@ -2522,7 +2528,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.13,
+   "likes_per_day": 0.12,
    "band": "夜 17-22時"
   },
   {
@@ -2636,7 +2642,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.17,
+   "likes_per_day": 0.16,
    "band": "昼 11-17時"
   },
   {
@@ -2674,7 +2680,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.29,
+   "likes_per_day": 0.28,
    "band": "昼 11-17時"
   },
   {
@@ -2903,10 +2909,10 @@
     "就活・成長 / CAREER",
     "イベント・日常 / EVENT"
    ],
-   "likes": 361,
-   "comments": 30,
-   "gain_1d": 2,
-   "gain_7d": 31,
+   "likes": 364,
+   "comments": 31,
+   "gain_1d": 3,
+   "gain_7d": 30,
    "likes_per_day": 2.33,
    "band": "昼 11-17時"
   },
@@ -3561,7 +3567,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.02,
+   "likes_per_day": 0.01,
    "band": "昼 11-17時"
   },
   {
@@ -4040,7 +4046,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.03,
+   "likes_per_day": 0.02,
    "band": "昼 11-17時"
   },
   {
@@ -5909,7 +5915,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.06,
+   "likes_per_day": 0.05,
    "band": "昼 11-17時"
   },
   {
@@ -6014,23 +6020,23 @@
    "band": "深夜 22-5時"
   }
  ],
- "weekly_generated": false,
+ "weekly_generated": true,
  "latest_weekly": {
-  "date": "2026-11-22",
-  "period": "2026-11-16 〜 2026-11-22",
+  "date": "2026-11-29",
+  "period": "2026-11-23 〜 2026-11-29",
   "lines": [
-   "フォロワーは今週 +16人（先週 +25人）。",
-   "記事全体で新たに 201 スキを獲得。",
-   "今週の投稿は 4 本。",
-   "1投稿あたりのフォロワー増は約 4.0人。",
-   "ゲームクリエイターズマガジンへの追加は今週 +1489件（記録できた4日分）。",
-   "フォロワー増加とマガジン追加数の相関係数: データ不足（4/14日）。",
+   "フォロワーは今週 +26人（先週 +16人）。",
+   "記事全体で新たに 288 スキを獲得。",
+   "今週の投稿は 5 本。",
+   "1投稿あたりのフォロワー増は約 5.2人。",
+   "ゲームクリエイターズマガジンへの追加は今週 +3727件。",
+   "フォロワー増加とマガジン追加数の相関係数: データ不足（11/14日）。",
    "今週いちばん伸びた記事:",
-   "  1. ゲーム系専門学生が1年半でゲームを35本作って分かったこと はる日記#280（+47スキ）",
-   "  2. noteを280本書いて分かった、スキ10の記事とスキ300の記事の違い はる日記#281（+38スキ）",
-   "  3. 「【学園祭】ゲーム展示に企画運営、全身青タイツまで。全力で楽しんだ学園祭を振り返る」 はる日記#278（+32スキ）",
-   "今週公開の中でのトップは「ゲーム系専門学生が1年半でゲームを35本作って分かったこと はる日記#280」の 47 スキ（公開数日で、先月公開記事の平均 62 スキの 0.8倍）。",
-   "カテゴリ別の平均スキは「イベント・日常」が 24.8 で最多、「考察・コラム」が 5.8 で最少。"
+   "  1. noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282（+39スキ）",
+   "  2. ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285（+37スキ）",
+   "  3. noteを280本書いて分かった、スキ10の記事とスキ300の記事の違い はる日記#281（+37スキ）",
+   "今週公開の中でのトップは「noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282」の 39 スキ（公開数日で、先月公開記事の平均 52 スキの 0.7倍）。",
+   "カテゴリ別の平均スキは「イベント・日常」が 25.8 で最多、「考察・コラム」が 5.8 で最少。"
   ]
  }
 }
