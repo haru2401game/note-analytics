@@ -339,5 +339,14 @@
   "total_likes": 5099,
   "total_comments": 185,
   "magazine_notes": 29773
+ },
+ {
+  "date": "2026-12-01",
+  "followers": 439,
+  "following": 9,
+  "notes": 288,
+  "total_likes": 5122,
+  "total_comments": 186,
+  "magazine_notes": 30625
  }
 ]
