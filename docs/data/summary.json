@@ -1,27 +1,32 @@
 {
- "updated_at": "2026-12-10 14:13",
- "date": "2026-12-10",
+ "updated_at": "2026-12-11 16:17",
+ "date": "2026-12-11",
  "user": "ha_03ru_01",
  "nickname": "長屋晴太 | はる🌎🎮[ゲームプログラマー志望]",
  "tracking_since": "2026-10-21",
  "kpi": {
-  "followers": 455,
-  "followers_1d": 8,
-  "followers_7d": 13,
-  "followers_30d": 78,
-  "total_likes": 5279,
-  "likes_1d": 32,
-  "likes_7d": 130,
+  "followers": 459,
+  "followers_1d": 4,
+  "followers_7d": 16,
+  "followers_30d": 81,
+  "total_likes": 5293,
+  "likes_1d": 14,
+  "likes_7d": 125,
   "notes": 289,
   "posts_7d": 1,
-  "total_comments": 195,
+  "total_comments": 196,
   "avg_likes": 18.3
  },
  "top_gainers_1d": [
   {
    "title": "Waveごとに武器が変わるFPS『RUN UNBOUND GUN』｜6人チームで制作し、部内コンテストTRiGGで準優秀賞 はる日記#286",
    "url": "https://note.com/ha_03ru_01/n/n7b3ca2edbfc5",
-   "gain": 21
+   "gain": 4
+  },
+  {
+   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
+   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
+   "gain": 4
   },
   {
    "title": "長屋晴太｜ゲームプログラマー志望のポートフォリオ【28卒】",
@@ -29,18 +34,13 @@
    "gain": 4
   },
   {
-   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
-   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
-   "gain": 3
-  },
-  {
    "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
    "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
    "gain": 1
   },
   {
-   "title": "学生チームのゲームジャム作品が、東京ゲームショウに出展されるまで｜『ししとう』の4か月 はる日記#283",
-   "url": "https://note.com/ha_03ru_01/n/n457909d56e63",
+   "title": "noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282",
+   "url": "https://note.com/ha_03ru_01/n/n0c152926b75a",
    "gain": 1
   }
  ],
@@ -48,12 +48,12 @@
   {
    "title": "Waveごとに武器が変わるFPS『RUN UNBOUND GUN』｜6人チームで制作し、部内コンテストTRiGGで準優秀賞 はる日記#286",
    "url": "https://note.com/ha_03ru_01/n/n7b3ca2edbfc5",
-   "gain": 42
+   "gain": 46
   },
   {
    "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
    "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
-   "gain": 30
+   "gain": 24
   },
   {
    "title": "長屋晴太｜ゲームプログラマー志望のポートフォリオ【28卒】",
@@ -63,7 +63,7 @@
   {
    "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
    "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
-   "gain": 21
+   "gain": 19
   },
   {
    "title": "noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282",
@@ -82,14 +82,14 @@
   {
    "name": "就活・学び",
    "count": 23,
-   "avg_likes": 19.7,
+   "avg_likes": 19.9,
    "median_likes": 11,
    "low_sample": false
   },
   {
    "name": "ゲーム制作ログ",
    "count": 164,
-   "avg_likes": 15.1,
+   "avg_likes": 15.2,
    "median_likes": 9.0,
    "low_sample": false
   },
@@ -112,7 +112,7 @@
   {
    "name": "火",
    "count": 47,
-   "avg_likes": 14.9,
+   "avg_likes": 15.0,
    "median_likes": 11,
    "low_sample": false
   },
@@ -133,14 +133,14 @@
   {
    "name": "金",
    "count": 51,
-   "avg_likes": 17.1,
+   "avg_likes": 17.2,
    "median_likes": 14,
    "low_sample": false
   },
   {
    "name": "土",
    "count": 27,
-   "avg_likes": 31.4,
+   "avg_likes": 31.6,
    "median_likes": 16,
    "low_sample": false
   },
@@ -156,14 +156,14 @@
   {
    "name": "朝 5-11時",
    "count": 150,
-   "avg_likes": 19.0,
+   "avg_likes": 19.1,
    "median_likes": 16.0,
    "low_sample": false
   },
   {
    "name": "昼 11-17時",
    "count": 100,
-   "avg_likes": 18.3,
+   "avg_likes": 18.4,
    "median_likes": 9.5,
    "low_sample": false
   },
@@ -527,21 +527,27 @@
    "followers_delta": 8,
    "magazine_added": 860,
    "posts": 0
+  },
+  {
+   "date": "2026-12-11",
+   "followers_delta": 4,
+   "magazine_added": 708,
+   "posts": 0
   }
  ],
  "magazine": {
   "key": "mbede04c37bef",
   "name": "ゲームクリエイターズマガジン",
-  "notes": 35184,
+  "notes": 35892,
   "tracking_since": "2026-11-18",
-  "added_1d": 860,
+  "added_1d": 708,
   "week": {
-   "added": 2972,
-   "days": 6
+   "added": 3680,
+   "days": 7
   },
   "correlation": {
-   "r": 0.24,
-   "n": 20,
+   "r": 0.26,
+   "n": 21,
    "min_days": 14,
    "status": "ok"
   }
@@ -560,11 +566,11 @@
     "【🎮 制作ゲーム一覧】",
     "開発・制作 / DEVELOPMENT"
    ],
-   "likes": 42,
+   "likes": 46,
    "comments": 4,
-   "gain_1d": 21,
-   "gain_7d": 42,
-   "likes_per_day": 14.0,
+   "gain_1d": 4,
+   "gain_7d": 46,
+   "likes_per_day": 11.5,
    "band": "昼 11-17時"
   },
   {
@@ -579,11 +585,11 @@
    "magazines": [
     "就活・成長 / CAREER"
    ],
-   "likes": 87,
+   "likes": 91,
    "comments": 5,
-   "gain_1d": 3,
-   "gain_7d": 30,
-   "likes_per_day": 6.21,
+   "gain_1d": 4,
+   "gain_7d": 24,
+   "likes_per_day": 6.07,
    "band": "朝 5-11時"
   },
   {
@@ -598,11 +604,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 68,
+   "likes": 69,
    "comments": 1,
    "gain_1d": 1,
-   "gain_7d": 21,
-   "likes_per_day": 4.53,
+   "gain_7d": 19,
+   "likes_per_day": 4.31,
    "band": "朝 5-11時"
   },
   {
@@ -621,8 +627,8 @@
    "likes": 43,
    "comments": 0,
    "gain_1d": 0,
-   "gain_7d": 4,
-   "likes_per_day": 2.69,
+   "gain_7d": 3,
+   "likes_per_day": 2.53,
    "band": "朝 5-11時"
   },
   {
@@ -639,9 +645,9 @@
    ],
    "likes": 30,
    "comments": 2,
-   "gain_1d": 1,
+   "gain_1d": 0,
    "gain_7d": 4,
-   "likes_per_day": 1.76,
+   "likes_per_day": 1.67,
    "band": "朝 5-11時"
   },
   {
@@ -656,11 +662,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 49,
+   "likes": 50,
    "comments": 6,
    "gain_1d": 1,
    "gain_7d": 5,
-   "likes_per_day": 2.72,
+   "likes_per_day": 2.63,
    "band": "朝 5-11時"
   },
   {
@@ -677,9 +683,9 @@
    ],
    "likes": 82,
    "comments": 3,
-   "gain_1d": 1,
+   "gain_1d": 0,
    "gain_7d": 4,
-   "likes_per_day": 3.9,
+   "likes_per_day": 3.73,
    "band": "朝 5-11時"
   },
   {
@@ -698,7 +704,7 @@
    "comments": 6,
    "gain_1d": 0,
    "gain_7d": -1,
-   "likes_per_day": 3.27,
+   "likes_per_day": 3.13,
    "band": "朝 5-11時"
   },
   {
@@ -717,12 +723,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.91,
+   "likes_per_day": 0.88,
    "band": "朝 5-11時"
   },
   {
    "key": "n1276aa3d04c0",
-   "title": "「【学園祭】ゲーム展示に企画運営、全身青タイツまで。全力で楽しんだ学園祭を振り返る」 はる日記#278",
+   "title": "【学園祭】ゲーム展示に企画運営、全身青タイツ。全力で楽しんだ学園祭を振り返る はる日記#278",
    "url": "https://note.com/ha_03ru_01/n/n1276aa3d04c0",
    "published_at": "2026-11-16 16:36",
    "weekday": "月",
@@ -736,12 +742,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.52,
+   "likes_per_day": 1.46,
    "band": "昼 11-17時"
   },
   {
    "key": "ne182fb52c96a",
-   "title": "「【Unity】ボス戦を作ってゲームループを完成させるまで ― アニメーション3つのボスをどう戦わせたか」 はる日記#277",
+   "title": "【Unity】ボス戦を作ってゲームループを完成させるまで ― アニメーション3つのボスをどう戦わせたか はる日記#277",
    "url": "https://note.com/ha_03ru_01/n/ne182fb52c96a",
    "published_at": "2026-11-12 10:10",
    "weekday": "木",
@@ -755,12 +761,12 @@
    "comments": 1,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.76,
+   "likes_per_day": 1.7,
    "band": "朝 5-11時"
   },
   {
    "key": "n199a0362e906",
-   "title": "「ゲーム制作もWeb制作も、楽しい理由は同じだった」 はる日記#276",
+   "title": "ゲーム制作もWeb制作も、楽しい理由は同じだった はる日記#276",
    "url": "https://note.com/ha_03ru_01/n/n199a0362e906",
    "published_at": "2026-11-10 11:50",
    "weekday": "火",
@@ -774,12 +780,12 @@
    "comments": 4,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 2.06,
+   "likes_per_day": 2.0,
    "band": "昼 11-17時"
   },
   {
    "key": "n9d09ae35d9de",
-   "title": "「頭の良いPDCAよりアホなDDDDという話」 はる日記#275",
+   "title": "頭の良いPDCAよりアホなDDDDという話 はる日記#275",
    "url": "https://note.com/ha_03ru_01/n/n9d09ae35d9de",
    "published_at": "2026-10-29 06:14",
    "weekday": "木",
@@ -793,12 +799,12 @@
    "comments": 10,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 2.56,
+   "likes_per_day": 2.5,
    "band": "朝 5-11時"
   },
   {
    "key": "n9963645ee641",
-   "title": "「いつからか自分で考えられなくなっていた」 はる日記#274",
+   "title": "いつからか自分で考えられなくなっていた はる日記#274",
    "url": "https://note.com/ha_03ru_01/n/n9963645ee641",
    "published_at": "2026-10-28 12:29",
    "weekday": "水",
@@ -812,12 +818,12 @@
    "comments": 10,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 2.11,
+   "likes_per_day": 2.07,
    "band": "昼 11-17時"
   },
   {
    "key": "n6bd60f23ec6e",
-   "title": "「ポートフォリオサイトをリニューアル！1本のゲームのように遊べるサイトを作ってみた」 はる日記#273",
+   "title": "ポートフォリオサイトをリニューアル！1本のゲームのように遊べるサイトを作ってみた はる日記#273",
    "url": "https://note.com/ha_03ru_01/n/n6bd60f23ec6e",
    "published_at": "2026-10-24 10:00",
    "weekday": "土",
@@ -831,12 +837,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 2,
-   "likes_per_day": 0.98,
+   "likes_per_day": 0.96,
    "band": "朝 5-11時"
   },
   {
    "key": "nf9074576172d",
-   "title": "「【3Dゲーム制作】コインの使い道、スキルツリーの実装！」 はる日記#272",
+   "title": "【3Dゲーム制作】コインの使い道、スキルツリーの実装！ はる日記#272",
    "url": "https://note.com/ha_03ru_01/n/nf9074576172d",
    "published_at": "2026-10-23 08:48",
    "weekday": "金",
@@ -850,12 +856,12 @@
    "comments": 1,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.57,
+   "likes_per_day": 0.56,
    "band": "朝 5-11時"
   },
   {
    "key": "n68f4c852f886",
-   "title": "「無料ブラウザゲームサイトを作ってみた」 はる日記#271",
+   "title": "無料ブラウザゲームサイトを作ってみた はる日記#271",
    "url": "https://note.com/ha_03ru_01/n/n68f4c852f886",
    "published_at": "2026-10-22 06:36",
    "weekday": "木",
@@ -869,12 +875,12 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.74,
+   "likes_per_day": 0.73,
    "band": "朝 5-11時"
   },
   {
    "key": "n5f35e244d397",
-   "title": "「【3Dゲーム制作】ゲームオーバーやセーブ機能を実装！戦闘報酬システムにも挑戦」 はる日記 #270",
+   "title": "【3Dゲーム制作】ゲームオーバーやセーブ機能を実装！戦闘報酬システムにも挑戦 はる日記 #270",
    "url": "https://note.com/ha_03ru_01/n/n5f35e244d397",
    "published_at": "2026-10-21 06:23",
    "weekday": "水",
@@ -888,12 +894,12 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.59,
+   "likes_per_day": 0.58,
    "band": "朝 5-11時"
   },
   {
    "key": "n7cc49151c940",
-   "title": "「【3Dゲーム制作】敵のAIとレベルアップを実装！戦闘システムをブラッシュアップ」 はる日記#269",
+   "title": "【3Dゲーム制作】敵のAIとレベルアップを実装！戦闘システムをブラッシュアップ はる日記#269",
    "url": "https://note.com/ha_03ru_01/n/n7cc49151c940",
    "published_at": "2026-10-20 06:23",
    "weekday": "火",
@@ -907,12 +913,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.6,
+   "likes_per_day": 0.58,
    "band": "朝 5-11時"
   },
   {
    "key": "ncc00ee02dc4e",
-   "title": "「ゲームを途中でやめた人は、つまらなかったから？ 約88万回表示された投稿から考えたこと」 はる日記#268",
+   "title": "ゲームを途中でやめた人は、つまらなかったから？ 約88万回表示された投稿から考えたこと はる日記#268",
    "url": "https://note.com/ha_03ru_01/n/ncc00ee02dc4e",
    "published_at": "2026-10-19 05:21",
    "weekday": "月",
@@ -926,12 +932,12 @@
    "comments": 8,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.75,
+   "likes_per_day": 0.74,
    "band": "朝 5-11時"
   },
   {
    "key": "n847fa87f6c59",
-   "title": "「3DアクションRPG制作ver3.0 | 敵が現れた。」 はる日記#267",
+   "title": "3DアクションRPG制作ver3.0 | 敵が現れた。 はる日記#267",
    "url": "https://note.com/ha_03ru_01/n/n847fa87f6c59",
    "published_at": "2026-10-17 15:16",
    "weekday": "土",
@@ -945,12 +951,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.47,
+   "likes_per_day": 0.46,
    "band": "昼 11-17時"
   },
   {
    "key": "n81efbd7b3879",
-   "title": "「Unityで3DアクションRPG制作ver2.0 | プレイヤーのアニメーション実装」 はる日記#266",
+   "title": "【3DアクションRPG制作ver2.0】プレイヤーのアニメーション実装 はる日記#266",
    "url": "https://note.com/ha_03ru_01/n/n81efbd7b3879",
    "published_at": "2026-10-16 06:26",
    "weekday": "金",
@@ -964,12 +970,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.48,
+   "likes_per_day": 0.47,
    "band": "朝 5-11時"
   },
   {
    "key": "n19dec73264c5",
-   "title": "「Unityで3DアクションRPGを制作開始！6本目のゲーム制作に挑戦」 はる日記#265",
+   "title": "Unityで3DアクションRPGを制作開始！6本目のゲーム制作に挑戦 はる日記#265",
    "url": "https://note.com/ha_03ru_01/n/n19dec73264c5",
    "published_at": "2026-10-15 04:33",
    "weekday": "木",
@@ -1003,7 +1009,7 @@
    "comments": 3,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.43,
+   "likes_per_day": 0.42,
    "band": "朝 5-11時"
   },
   {
@@ -1023,12 +1029,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.54,
+   "likes_per_day": 0.53,
    "band": "深夜 22-5時"
   },
   {
    "key": "n196711e9c4b4",
-   "title": "「正解を探すのをやめてみる| ゲーム業界で働く方との対話で気づいたこと」 はる日記#262",
+   "title": "正解を探すのをやめてみる| ゲーム業界で働く方との対話で気づいたこと はる日記#262",
    "url": "https://note.com/ha_03ru_01/n/n196711e9c4b4",
    "published_at": "2026-10-12 05:41",
    "weekday": "月",
@@ -1042,12 +1048,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.5,
+   "likes_per_day": 0.49,
    "band": "朝 5-11時"
   },
   {
    "key": "n8b32c5d362e9",
-   "title": "「ゲームプログラマーに技術だけでは足りない？ビジネスマナーの授業で学んだ3つの力」 はる日記#261",
+   "title": "ゲームプログラマーに技術だけでは足りない？ビジネスマナーの授業で学んだ3つの力 はる日記#261",
    "url": "https://note.com/ha_03ru_01/n/n8b32c5d362e9",
    "published_at": "2026-10-11 08:38",
    "weekday": "日",
@@ -1061,7 +1067,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.43,
+   "likes_per_day": 0.42,
    "band": "朝 5-11時"
   },
   {
@@ -1121,12 +1127,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.57,
+   "likes_per_day": 0.56,
    "band": "朝 5-11時"
   },
   {
    "key": "n7833f350e967",
-   "title": "「ゲームジャムは何のため？主催したい私が、運営経験者に教わった『挑戦の場』という考え方」 はる日記#257",
+   "title": "ゲームジャムは何のため？主催したい私が、運営経験者に教わった『挑戦の場』という考え方 はる日記#257",
    "url": "https://note.com/ha_03ru_01/n/n7833f350e967",
    "published_at": "2026-10-08 10:14",
    "weekday": "木",
@@ -1140,12 +1146,12 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.36,
+   "likes_per_day": 0.35,
    "band": "朝 5-11時"
   },
   {
    "key": "nbfa424b0813d",
-   "title": "「ゲーム業界を目指す専門学生の自己分析｜20作品の制作から見つけた「行動力」という強み」 はる日記#256",
+   "title": "ゲーム業界を目指す専門学生の自己分析｜20作品の制作から見つけた「行動力」という強み はる日記#256",
    "url": "https://note.com/ha_03ru_01/n/nbfa424b0813d",
    "published_at": "2026-10-07 09:25",
    "weekday": "水",
@@ -1159,12 +1165,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.43,
+   "likes_per_day": 0.42,
    "band": "朝 5-11時"
   },
   {
    "key": "n2a5052ecbe1c",
-   "title": "「ゲーム業界の就活で自分を伝えるには？専門学生が考えるゲーム制作と発信」 はる日記#255",
+   "title": "ゲーム業界の就活で自分を伝えるには？専門学生が考えるゲーム制作と発信 はる日記#255",
    "url": "https://note.com/ha_03ru_01/n/n2a5052ecbe1c",
    "published_at": "2026-10-06 22:16",
    "weekday": "火",
@@ -1183,7 +1189,7 @@
   },
   {
    "key": "n05fe9751d628",
-   "title": "「ゲーム業界を目指す専門学生が考える「学ぶ目的」｜ゲーム制作と将来の目標」 はる日記#254",
+   "title": "ゲームプログラマーを目指す専門学生が考える「学ぶ目的」｜ゲーム制作と将来の目標 はる日記#254",
    "url": "https://note.com/ha_03ru_01/n/n05fe9751d628",
    "published_at": "2026-10-05 07:04",
    "weekday": "月",
@@ -1197,12 +1203,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.42,
+   "likes_per_day": 0.41,
    "band": "朝 5-11時"
   },
   {
    "key": "n64e6843d5108",
-   "title": "「ゲーム会社の人との交流で学んだこと｜サイバーコネクトツーのスケート会に参加」 はる日記#253",
+   "title": "ゲーム会社の人との交流で学んだこと｜サイバーコネクトツーのスケート会に参加 はる日記#253",
    "url": "https://note.com/ha_03ru_01/n/n64e6843d5108",
    "published_at": "2026-10-04 15:29",
    "weekday": "日",
@@ -1216,12 +1222,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.78,
+   "likes_per_day": 0.77,
    "band": "昼 11-17時"
   },
   {
    "key": "ne42c4038303c",
-   "title": "「ゲームジャムを主催すると何が学べる？専門学生がイベント運営に挑戦したい理由」 はる日記#252",
+   "title": "ゲームジャムを主催すると何が学べる？専門学生がイベント運営に挑戦したい理由 はる日記#252",
    "url": "https://note.com/ha_03ru_01/n/ne42c4038303c",
    "published_at": "2026-10-03 08:15",
    "weekday": "土",
@@ -1240,7 +1246,7 @@
   },
   {
    "key": "n60ec7150355f",
-   "title": "「ゲームは作るだけでは遊んでもらえない？ゲーム業界を目指す専門学生が「届ける側」を学びたい理由」 はる日記#251",
+   "title": "ゲームは作るだけでは遊んでもらえない？ゲーム業界を目指す専門学生が「届ける側」を学びたい理由 はる日記#251",
    "url": "https://note.com/ha_03ru_01/n/n60ec7150355f",
    "published_at": "2026-10-02 05:47",
    "weekday": "金",
@@ -1254,7 +1260,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.5,
+   "likes_per_day": 0.49,
    "band": "朝 5-11時"
   },
   {
@@ -1273,12 +1279,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.55,
+   "likes_per_day": 0.54,
    "band": "昼 11-17時"
   },
   {
    "key": "n104c7f522e65",
-   "title": "「ゲームジャムからTGS2026へ｜学生チーム制作の2D対戦アクション『ししとう』」 はる日記#249",
+   "title": "ゲームジャムからTGS2026へ｜学生チーム制作の2D対戦アクション『ししとう』 はる日記#249",
    "url": "https://note.com/ha_03ru_01/n/n104c7f522e65",
    "published_at": "2026-09-30 06:06",
    "weekday": "水",
@@ -1293,12 +1299,12 @@
    "comments": 4,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.28,
+   "likes_per_day": 0.27,
    "band": "朝 5-11時"
   },
   {
    "key": "n393d202b7ebb",
-   "title": "「Xboxコントローラー対応で遊びやすさは変わる？2D対戦ゲーム『ししとう』の開発記録」 はる日記#248",
+   "title": "Xboxコントローラー対応で遊びやすさは変わる？2D対戦ゲーム『ししとう』の開発記録 はる日記#248",
    "url": "https://note.com/ha_03ru_01/n/n393d202b7ebb",
    "published_at": "2026-09-29 12:27",
    "weekday": "火",
@@ -1317,7 +1323,7 @@
   },
   {
    "key": "nfd63bafde30c",
-   "title": "「ゲーム系専門学生が学生のうちにやりたいこと4選｜一人旅や海外に挑戦したい理由」 はる日記#247",
+   "title": "ゲーム系専門学生が学生のうちにやりたいこと4選｜一人旅や海外に挑戦したい理由 はる日記#247",
    "url": "https://note.com/ha_03ru_01/n/nfd63bafde30c",
    "published_at": "2026-09-28 08:11",
    "weekday": "月",
@@ -1336,7 +1342,7 @@
   },
   {
    "key": "n92e6a4224400",
-   "title": "「ゲーム制作をSNS・ブログで発信するメリット7つ｜専門学生が続ける理由」 はる日記#246",
+   "title": "ゲーム制作をSNS・ブログで発信するメリット7つ｜専門学生が続ける理由 はる日記#246",
    "url": "https://note.com/ha_03ru_01/n/n92e6a4224400",
    "published_at": "2026-09-27 05:32",
    "weekday": "日",
@@ -1350,12 +1356,12 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.23,
+   "likes_per_day": 0.22,
    "band": "朝 5-11時"
   },
   {
    "key": "n07eda4dc33fa",
-   "title": "「AI生成画像から自作UIへ｜『ししとう』のモード選択画面を遊びやすく改善」 はる日記#245",
+   "title": "AI生成画像から自作UIへ｜『ししとう』のモード選択画面を遊びやすく改善 はる日記#245",
    "url": "https://note.com/ha_03ru_01/n/n07eda4dc33fa",
    "published_at": "2026-09-26 10:21",
    "weekday": "土",
@@ -1374,7 +1380,7 @@
   },
   {
    "key": "n119ee87ffca7",
-   "title": "「TGSで気づいた操作課題を改善｜『ししとう』のキャラクター選択を変更」 はる日記#244",
+   "title": "TGSで気づいた操作課題を改善｜『ししとう』のキャラクター選択を変更 はる日記#244",
    "url": "https://note.com/ha_03ru_01/n/n119ee87ffca7",
    "published_at": "2026-09-25 06:42",
    "weekday": "金",
@@ -1393,7 +1399,7 @@
   },
   {
    "key": "n9d464cb2a9ab",
-   "title": "「ゲームは誰に見せるかで評価が変わる？ゲームジャム・展示・就活で気づいたこと」 はる日記#243",
+   "title": "ゲームは誰に見せるかで評価が変わる？ゲームジャム・展示・就活で気づいたこと はる日記#243",
    "url": "https://note.com/ha_03ru_01/n/n9d464cb2a9ab",
    "published_at": "2026-09-24 06:20",
    "weekday": "木",
@@ -1412,7 +1418,7 @@
   },
   {
    "key": "nd2bf747bbff1",
-   "title": "「TGS出展後に『ししとう』の開発方針を見直した理由｜今後のロードマップ」 はる日記#242",
+   "title": "TGS出展後に『ししとう』の開発方針を見直した理由｜今後のロードマップ はる日記#242",
    "url": "https://note.com/ha_03ru_01/n/nd2bf747bbff1",
    "published_at": "2026-09-23 11:12",
    "weekday": "水",
@@ -1426,12 +1432,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": -1,
-   "likes_per_day": 0.8,
+   "likes_per_day": 0.79,
    "band": "昼 11-17時"
   },
   {
    "key": "n1d6635baefdb",
-   "title": "「IGCCゲームジャムでグランプリ受賞｜7人で1週間制作した2Dアクション『Falien』」 はる日記#241",
+   "title": "IGCCゲームジャムでグランプリ受賞｜7人で1週間制作した2Dアクション『Falien』 はる日記#241",
    "url": "https://note.com/ha_03ru_01/n/n1d6635baefdb",
    "published_at": "2026-09-22 07:00",
    "weekday": "火",
@@ -1446,12 +1452,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.23,
+   "likes_per_day": 0.22,
    "band": "朝 5-11時"
   },
   {
    "key": "nad1ce72393da",
-   "title": "「TGS初出展で分かったこと｜最終日に感じた、遊ぶ側と展示する側の違い」 はる日記#240",
+   "title": "TGS初出展で分かったこと｜最終日に感じた、遊ぶ側と展示する側の違い はる日記#240",
    "url": "https://note.com/ha_03ru_01/n/nad1ce72393da",
    "published_at": "2026-09-21 12:46",
    "weekday": "月",
@@ -1465,12 +1471,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": -1,
-   "likes_per_day": 0.85,
+   "likes_per_day": 0.84,
    "band": "昼 11-17時"
   },
   {
    "key": "nb3630811666d",
-   "title": "「TGS2026一般公開日、学生制作ゲーム『ししとう』を遊んでもらって気づいたこと」 はる日記#239",
+   "title": "TGS2026一般公開日、学生制作ゲーム『ししとう』を遊んでもらって気づいたこと はる日記#239",
    "url": "https://note.com/ha_03ru_01/n/nb3630811666d",
    "published_at": "2026-09-20 08:46",
    "weekday": "日",
@@ -1484,12 +1490,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.26,
+   "likes_per_day": 0.25,
    "band": "朝 5-11時"
   },
   {
    "key": "na3bb5d3c2c2e",
-   "title": "「学生が東京ゲームショウでゲームを初展示｜『ししとう』のTGSビジネスデイ体験」 はる日記#238",
+   "title": "学生が東京ゲームショウでゲームを初展示｜『ししとう』のTGSビジネスデイ体験 はる日記#238",
    "url": "https://note.com/ha_03ru_01/n/na3bb5d3c2c2e",
    "published_at": "2026-09-19 22:18",
    "weekday": "土",
@@ -1508,7 +1514,7 @@
   },
   {
    "key": "n999f38630861",
-   "title": "「東京ゲームショウ2026のビジネスデイに初参加｜学生がゲーム会社の人と話して学んだこと」 はる日記#237",
+   "title": "東京ゲームショウ2026のビジネスデイに初参加｜学生がゲーム会社の人と話して学んだこと はる日記#237",
    "url": "https://note.com/ha_03ru_01/n/n999f38630861",
    "published_at": "2026-09-17 23:18",
    "weekday": "木",
@@ -1522,7 +1528,7 @@
    "comments": 4,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.58,
+   "likes_per_day": 1.56,
    "band": "深夜 22-5時"
   },
   {
@@ -1541,12 +1547,12 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.35,
+   "likes_per_day": 0.34,
    "band": "深夜 22-5時"
   },
   {
    "key": "n6581f6f43d45",
-   "title": "「ゲームジャム終盤のプロジェクト統合で問題続出｜IGCC5日目の開発記録」 はる日記#235",
+   "title": "ゲームジャム終盤のプロジェクト統合で問題続出｜IGCC5日目の開発記録 はる日記#235",
    "url": "https://note.com/ha_03ru_01/n/n6581f6f43d45",
    "published_at": "2026-09-15 19:14",
    "weekday": "火",
@@ -1565,7 +1571,7 @@
   },
   {
    "key": "n02565cd98d5c",
-   "title": "「ゲームジャムで3ステージ案を1つに再構成｜IGCCで決めたステージとギミック」 はる日記#234",
+   "title": "ゲームジャムで3ステージ案を1つに再構成｜IGCCで決めたステージとギミック はる日記#234",
    "url": "https://note.com/ha_03ru_01/n/n02565cd98d5c",
    "published_at": "2026-09-12 08:41",
    "weekday": "土",
@@ -1584,7 +1590,7 @@
   },
   {
    "key": "ne13deebb546a",
-   "title": "「6言語のローカライズに挑戦して分かったこと｜IGCCでの実装とUI調整」 はる日記#233",
+   "title": "6言語のローカライズに挑戦して分かったこと｜IGCCでの実装とUI調整 はる日記#233",
    "url": "https://note.com/ha_03ru_01/n/ne13deebb546a",
    "published_at": "2026-09-11 07:25",
    "weekday": "金",
@@ -1603,7 +1609,7 @@
   },
   {
    "key": "ne1fcc5004070",
-   "title": "「海外クリエイターとゲーム企画を決定｜IGCC初日に決めた内容と役割分担」 はる日記#232",
+   "title": "海外クリエイターとゲーム企画を決定｜IGCC初日に決めた内容と役割分担 はる日記#232",
    "url": "https://note.com/ha_03ru_01/n/ne1fcc5004070",
    "published_at": "2026-09-08 15:59",
    "weekday": "火",
@@ -1622,7 +1628,7 @@
   },
   {
    "key": "n3a862c00df70",
-   "title": "「専門学生の夏休み明けに始まる4つの挑戦｜IGCC・TGS出展・就職活動」 はる日記#231",
+   "title": "専門学生の夏休み明けに始まる4つの挑戦｜IGCC・TGS出展・就職活動 はる日記#231",
    "url": "https://note.com/ha_03ru_01/n/n3a862c00df70",
    "published_at": "2026-09-07 06:05",
    "weekday": "月",
@@ -1636,12 +1642,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.13,
+   "likes_per_day": 0.12,
    "band": "朝 5-11時"
   },
   {
    "key": "nf1549fafd48e",
-   "title": "「専門学生の夏休みを振り返る｜バイトの反省とゲーム会社の1Dayインターン」 はる日記#230",
+   "title": "専門学生の夏休みを振り返る｜バイトの反省とゲーム会社の1Dayインターン はる日記#230",
    "url": "https://note.com/ha_03ru_01/n/nf1549fafd48e",
    "published_at": "2026-09-06 07:51",
    "weekday": "日",
@@ -1660,7 +1666,7 @@
   },
   {
    "key": "nb210580aa760",
-   "title": "「学生チームのゲーム『ししとう』がTGS2026に出展｜展示に向けた開発の挑戦」 はる日記#229",
+   "title": "学生チームのゲーム『ししとう』がTGS2026に出展｜展示に向けた開発の挑戦 はる日記#229",
    "url": "https://note.com/ha_03ru_01/n/nb210580aa760",
    "published_at": "2026-09-05 07:49",
    "weekday": "土",
@@ -1679,7 +1685,7 @@
   },
   {
    "key": "nf54d278a548b",
-   "title": "「一人の時間は成長につながる？孤独を感じた専門学生が考えたこと」 はる日記#228",
+   "title": "一人の時間は成長につながる？孤独を感じた専門学生が考えたこと はる日記#228",
    "url": "https://note.com/ha_03ru_01/n/nf54d278a548b",
    "published_at": "2026-09-04 05:36",
    "weekday": "金",
@@ -1698,7 +1704,7 @@
   },
   {
    "key": "ncf3440a78a91",
-   "title": "「ゲームを作る人ほど、ゲームを純粋に楽しめなくなる？開発者になって気づいたこと」 はる日記#227",
+   "title": "ゲームを作る人ほど、ゲームを純粋に楽しめなくなる？開発者になって気づいたこと はる日記#227",
    "url": "https://note.com/ha_03ru_01/n/ncf3440a78a91",
    "published_at": "2026-09-03 11:08",
    "weekday": "木",
@@ -1717,7 +1723,7 @@
   },
   {
    "key": "nc646b3572b6f",
-   "title": "「ゲームの面白さはどう見つける？作る・遊ぶ・改善する中で気づいたこと」 はる日記#226",
+   "title": "ゲームの面白さはどう見つける？作る・遊ぶ・改善する中で気づいたこと はる日記#226",
    "url": "https://note.com/ha_03ru_01/n/nc646b3572b6f",
    "published_at": "2026-09-02 16:22",
    "weekday": "水",
@@ -1736,7 +1742,7 @@
   },
   {
    "key": "n68d80ed7f9eb",
-   "title": "「面白いゲームと売れるゲームの違いとは？ゲームの魅力を届けるために考えたこと」 はる日記#225",
+   "title": "面白いゲームと売れるゲームの違いとは？ゲームの魅力を届けるために考えたこと はる日記#225",
    "url": "https://note.com/ha_03ru_01/n/n68d80ed7f9eb",
    "published_at": "2026-09-01 10:39",
    "weekday": "火",
@@ -1750,12 +1756,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.28,
+   "likes_per_day": 0.27,
    "band": "朝 5-11時"
   },
   {
    "key": "n8ea9e7acc5ec",
-   "title": "「行動力がある人ほど休むべき？挑戦を続けるために必要な休息」 はる日記#224",
+   "title": "行動力がある人ほど休むべき？挑戦を続けるために必要な休息 はる日記#224",
    "url": "https://note.com/ha_03ru_01/n/n8ea9e7acc5ec",
    "published_at": "2026-08-31 06:31",
    "weekday": "月",
@@ -1769,12 +1775,12 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.21,
+   "likes_per_day": 0.2,
    "band": "朝 5-11時"
   },
   {
    "key": "n2ba11af700fb",
-   "title": "「ゲーム開発で難しいのはプログラミングだけじゃない｜完成に必要な「選択」とは」 はる日記#223",
+   "title": "ゲーム開発で難しいのはプログラミングだけじゃない｜完成に必要な「選択」とは はる日記#223",
    "url": "https://note.com/ha_03ru_01/n/n2ba11af700fb",
    "published_at": "2026-08-30 11:49",
    "weekday": "日",
@@ -1793,7 +1799,7 @@
   },
   {
    "key": "n344a86c4da7c",
-   "title": "「ゲームをたくさん作る意味はある？制作数と成長について専門学生が考えたこと」 はる日記#222",
+   "title": "ゲームをたくさん作る意味はある？制作数と成長について専門学生が考えたこと はる日記#222",
    "url": "https://note.com/ha_03ru_01/n/n344a86c4da7c",
    "published_at": "2026-08-29 08:33",
    "weekday": "土",
@@ -1812,7 +1818,7 @@
   },
   {
    "key": "nfa6b821d7ede",
-   "title": "「ゲーム開発者に必要なのはプログラミングだけ？マーケティングやビジネスも学ぶ理由」 はる日記#221",
+   "title": "ゲーム開発者に必要なのはプログラミングだけ？マーケティングやビジネスも学ぶ理由 はる日記#221",
    "url": "https://note.com/ha_03ru_01/n/nfa6b821d7ede",
    "published_at": "2026-08-28 06:58",
    "weekday": "金",
@@ -1831,7 +1837,7 @@
   },
   {
    "key": "n6b3f8cdfb1ef",
-   "title": "「ゲーム開発のやる気が出ないときは？疲れと先延ばしに悩む専門学生が考えた「5分だけ始める」方法」 はる日記#220",
+   "title": "ゲーム開発のやる気が出ないときは？疲れと先延ばしに悩む専門学生が考えた「5分だけ始める」方法 はる日記#220",
    "url": "https://note.com/ha_03ru_01/n/n6b3f8cdfb1ef",
    "published_at": "2026-08-27 15:34",
    "weekday": "木",
@@ -1850,7 +1856,7 @@
   },
   {
    "key": "n331cae7054ec",
-   "title": "「ゲームプログラマーにコミュニケーション能力は必要？チーム開発で気づいたこと」 はる日記#219",
+   "title": "ゲームプログラマーにコミュニケーション能力は必要？チーム開発で気づいたこと はる日記#219",
    "url": "https://note.com/ha_03ru_01/n/n331cae7054ec",
    "published_at": "2026-08-26 05:13",
    "weekday": "水",
@@ -1869,7 +1875,7 @@
   },
   {
    "key": "n3dc2f0444b8c",
-   "title": "「ゲーム会社のインターンで学んだ「やりたい」と伝える大切さ｜コロプラ1Day参加記」 はる日記#218",
+   "title": "ゲーム会社のインターンで学んだ「やりたい」と伝える大切さ はる日記#218",
    "url": "https://note.com/ha_03ru_01/n/n3dc2f0444b8c",
    "published_at": "2026-08-25 07:37",
    "weekday": "火",
@@ -1888,7 +1894,7 @@
   },
   {
    "key": "n7d1d04f68af0",
-   "title": "「ゲームが好きなだけでは就活の強みにならない？「好き」を行動に変える方法」 はる日記#217",
+   "title": "ゲームが好きなだけでは就活の強みにならない？「好き」を行動に変える方法 はる日記#217",
    "url": "https://note.com/ha_03ru_01/n/n7d1d04f68af0",
    "published_at": "2026-08-24 15:00",
    "weekday": "月",
@@ -1907,7 +1913,7 @@
   },
   {
    "key": "n0afd187e3908",
-   "title": "「ゲーム会社を起業するには何を学ぶ？ゲーム制作だけでは足りない経営・会計の知識」 はる日記#216",
+   "title": "ゲームを“作る”だけでは足りない？｜ゲームプログラマー志望の私が、ビジネスの視点を学びたい理由 はる日記#216",
    "url": "https://note.com/ha_03ru_01/n/n0afd187e3908",
    "published_at": "2026-08-23 08:08",
    "weekday": "日",
@@ -1926,7 +1932,7 @@
   },
   {
    "key": "nc45717ebf981",
-   "title": "「ゲーム開発者にマーケティングは必要？作ったゲームを遊んでもらうために考えたいこと」 はる日記#215",
+   "title": "ゲーム開発者にマーケティングは必要？作ったゲームを遊んでもらうために考えたいこと はる日記#215",
    "url": "https://note.com/ha_03ru_01/n/nc45717ebf981",
    "published_at": "2026-08-22 10:22",
    "weekday": "土",
@@ -1945,7 +1951,7 @@
   },
   {
    "key": "ndcfe76cab569",
-   "title": "「ゲームプログラマーは「何を作るか」も考える？実装する機能を選ぶ視点」 はる日記#214",
+   "title": "ゲームプログラマーは「何を作るか」も考える？実装する機能を選ぶ視点 はる日記#214",
    "url": "https://note.com/ha_03ru_01/n/ndcfe76cab569",
    "published_at": "2026-08-21 11:49",
    "weekday": "金",
@@ -2130,7 +2136,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.16,
+   "likes_per_day": 0.15,
    "band": "朝 5-11時"
   },
   {
@@ -2225,7 +2231,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.13,
+   "likes_per_day": 0.12,
    "band": "朝 5-11時"
   },
   {
@@ -2263,7 +2269,7 @@
    "comments": 5,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.36,
+   "likes_per_day": 0.35,
    "band": "朝 5-11時"
   },
   {
@@ -2340,7 +2346,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.11,
+   "likes_per_day": 0.1,
    "band": "朝 5-11時"
   },
   {
@@ -2475,7 +2481,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.14,
+   "likes_per_day": 0.13,
    "band": "朝 5-11時"
   },
   {
@@ -2532,7 +2538,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.13,
+   "likes_per_day": 0.12,
    "band": "朝 5-11時"
   },
   {
@@ -2570,7 +2576,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.17,
+   "likes_per_day": 0.16,
    "band": "朝 5-11時"
   },
   {
@@ -2608,7 +2614,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.12,
+   "likes_per_day": 0.11,
    "band": "夜 17-22時"
   },
   {
@@ -2646,7 +2652,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.16,
+   "likes_per_day": 0.15,
    "band": "朝 5-11時"
   },
   {
@@ -2741,7 +2747,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.17,
+   "likes_per_day": 0.16,
    "band": "朝 5-11時"
   },
   {
@@ -2856,7 +2862,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.1,
+   "likes_per_day": 0.09,
    "band": "朝 5-11時"
   },
   {
@@ -2989,11 +2995,11 @@
     "就活・成長 / CAREER",
     "イベント・日常 / EVENT"
    ],
-   "likes": 392,
-   "comments": 35,
+   "likes": 396,
+   "comments": 36,
    "gain_1d": 4,
    "gain_7d": 22,
-   "likes_per_day": 2.35,
+   "likes_per_day": 2.36,
    "band": "昼 11-17時"
   },
   {
