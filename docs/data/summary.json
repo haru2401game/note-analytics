@@ -1,41 +1,46 @@
 {
- "updated_at": "2026-12-14 14:17",
- "date": "2026-12-14",
+ "updated_at": "2026-12-15 20:40",
+ "date": "2026-12-15",
  "user": "ha_03ru_01",
  "nickname": "長屋晴太 | はる🌎🎮[ゲームプログラマー志望]",
  "tracking_since": "2026-10-21",
  "kpi": {
-  "followers": 456,
-  "followers_1d": 0,
-  "followers_7d": 13,
-  "followers_30d": 70,
-  "total_likes": 5313,
-  "likes_1d": 6,
-  "likes_7d": 119,
-  "notes": 289,
+  "followers": 460,
+  "followers_1d": 4,
+  "followers_7d": 16,
+  "followers_30d": 68,
+  "total_likes": 5349,
+  "likes_1d": 36,
+  "likes_7d": 127,
+  "notes": 290,
   "posts_7d": 1,
-  "total_comments": 198,
+  "total_comments": 197,
   "avg_likes": 18.4
  },
  "top_gainers_1d": [
   {
+   "title": "敗者復活戦を勝ち抜いて、ハルコレ2026のファイナリストに選ばれました はる日記#287",
+   "url": "https://note.com/ha_03ru_01/n/n20029a55fc77",
+   "gain": 16
+  },
+  {
    "title": "Waveごとに武器が変わるFPS『RUN UNBOUND GUN』｜6人チームで制作し、部内コンテストTRiGGで準優秀賞 はる日記#286",
    "url": "https://note.com/ha_03ru_01/n/n7b3ca2edbfc5",
-   "gain": 2
-  },
-  {
-   "title": "いつからか自分で考えられなくなっていた はる日記#274",
-   "url": "https://note.com/ha_03ru_01/n/n9963645ee641",
-   "gain": 2
-  },
-  {
-   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
-   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
-   "gain": 1
+   "gain": 7
   },
   {
    "title": "長屋晴太｜ゲームプログラマー志望のポートフォリオ【28卒】",
    "url": "https://note.com/ha_03ru_01/n/n831889094d62",
+   "gain": 6
+  },
+  {
+   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
+   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
+   "gain": 3
+  },
+  {
+   "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
+   "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
    "gain": 1
   }
  ],
@@ -43,48 +48,48 @@
   {
    "title": "Waveごとに武器が変わるFPS『RUN UNBOUND GUN』｜6人チームで制作し、部内コンテストTRiGGで準優秀賞 はる日記#286",
    "url": "https://note.com/ha_03ru_01/n/n7b3ca2edbfc5",
-   "gain": 59
-  },
-  {
-   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
-   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
-   "gain": 19
+   "gain": 61
   },
   {
    "title": "長屋晴太｜ゲームプログラマー志望のポートフォリオ【28卒】",
    "url": "https://note.com/ha_03ru_01/n/n831889094d62",
-   "gain": 18
+   "gain": 19
+  },
+  {
+   "title": "高校2年でIT国家資格3つに合格！16歳が実践した「合格必勝法」とは？",
+   "url": "https://note.com/ha_03ru_01/n/n21f9d072b208",
+   "gain": 17
+  },
+  {
+   "title": "敗者復活戦を勝ち抜いて、ハルコレ2026のファイナリストに選ばれました はる日記#287",
+   "url": "https://note.com/ha_03ru_01/n/n20029a55fc77",
+   "gain": 16
   },
   {
    "title": "ゲームジャムで最後まで完成できるチームは、何が違うのか｜チーム制作で「統合」を7回担当して分かった5つのこと はる日記#285",
    "url": "https://note.com/ha_03ru_01/n/nfe37ee09c246",
-   "gain": 12
-  },
-  {
-   "title": "noteのフォロワーとスキを毎日記録するツールを、PythonとGitHub Actionsで自作した はる日記#282",
-   "url": "https://note.com/ha_03ru_01/n/n0c152926b75a",
    "gain": 4
   }
  ],
  "categories": [
   {
    "name": "イベント・日常",
-   "count": 85,
-   "avg_likes": 26.5,
-   "median_likes": 21,
+   "count": 86,
+   "avg_likes": 26.4,
+   "median_likes": 21.0,
    "low_sample": false
   },
   {
    "name": "就活・学び",
    "count": 23,
-   "avg_likes": 20.1,
+   "avg_likes": 20.2,
    "median_likes": 11,
    "low_sample": false
   },
   {
    "name": "ゲーム制作ログ",
    "count": 164,
-   "avg_likes": 15.2,
+   "avg_likes": 15.3,
    "median_likes": 9.0,
    "low_sample": false
   },
@@ -106,9 +111,9 @@
   },
   {
    "name": "火",
-   "count": 47,
-   "avg_likes": 15.3,
-   "median_likes": 11,
+   "count": 48,
+   "avg_likes": 15.5,
+   "median_likes": 11.5,
    "low_sample": false
   },
   {
@@ -128,14 +133,14 @@
   {
    "name": "金",
    "count": 51,
-   "avg_likes": 17.2,
+   "avg_likes": 17.3,
    "median_likes": 14,
    "low_sample": false
   },
   {
    "name": "土",
    "count": 27,
-   "avg_likes": 31.6,
+   "avg_likes": 31.9,
    "median_likes": 16,
    "low_sample": false
   },
@@ -150,15 +155,15 @@
  "band_stats": [
   {
    "name": "朝 5-11時",
-   "count": 150,
+   "count": 151,
    "avg_likes": 19.1,
-   "median_likes": 16.0,
+   "median_likes": 16,
    "low_sample": false
   },
   {
    "name": "昼 11-17時",
    "count": 100,
-   "avg_likes": 18.6,
+   "avg_likes": 18.7,
    "median_likes": 9.5,
    "low_sample": false
   },
@@ -225,7 +230,7 @@
   },
   {
    "week": "12/14",
-   "posts": 0
+   "posts": 1
   }
  ],
  "daily_compare": [
@@ -546,26 +551,51 @@
    "followers_delta": 0,
    "magazine_added": 206,
    "posts": 0
+  },
+  {
+   "date": "2026-12-15",
+   "followers_delta": 4,
+   "magazine_added": 903,
+   "posts": 1
   }
  ],
  "magazine": {
   "key": "mbede04c37bef",
   "name": "ゲームクリエイターズマガジン",
-  "notes": 36523,
+  "notes": 37426,
   "tracking_since": "2026-11-18",
-  "added_1d": 206,
+  "added_1d": 903,
   "week": {
-   "added": 3244,
+   "added": 3459,
    "days": 7
   },
   "correlation": {
-   "r": 0.41,
-   "n": 24,
+   "r": 0.43,
+   "n": 25,
    "min_days": 14,
    "status": "ok"
   }
  },
  "articles": [
+  {
+   "key": "n20029a55fc77",
+   "title": "敗者復活戦を勝ち抜いて、ハルコレ2026のファイナリストに選ばれました はる日記#287",
+   "url": "https://note.com/ha_03ru_01/n/n20029a55fc77",
+   "published_at": "2026-12-15 10:06",
+   "weekday": "火",
+   "hour": 10,
+   "category": "イベント・日常",
+   "category_source": "magazine",
+   "magazines": [
+    "イベント・日常 / EVENT"
+   ],
+   "likes": 16,
+   "comments": 0,
+   "gain_1d": 16,
+   "gain_7d": 16,
+   "likes_per_day": 16.0,
+   "band": "朝 5-11時"
+  },
   {
    "key": "n7b3ca2edbfc5",
    "title": "Waveごとに武器が変わるFPS『RUN UNBOUND GUN』｜6人チームで制作し、部内コンテストTRiGGで準優秀賞 はる日記#286",
@@ -579,11 +609,11 @@
     "【🎮 制作ゲーム一覧】",
     "開発・制作 / DEVELOPMENT"
    ],
-   "likes": 59,
+   "likes": 66,
    "comments": 5,
-   "gain_1d": 2,
-   "gain_7d": 59,
-   "likes_per_day": 8.43,
+   "gain_1d": 7,
+   "gain_7d": 61,
+   "likes_per_day": 8.25,
    "band": "昼 11-17時"
   },
   {
@@ -598,11 +628,11 @@
    "magazines": [
     "就活・成長 / CAREER"
    ],
-   "likes": 95,
-   "comments": 5,
-   "gain_1d": 1,
-   "gain_7d": 19,
-   "likes_per_day": 5.28,
+   "likes": 98,
+   "comments": 4,
+   "gain_1d": 3,
+   "gain_7d": 17,
+   "likes_per_day": 5.16,
    "band": "朝 5-11時"
   },
   {
@@ -617,11 +647,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 70,
+   "likes": 71,
    "comments": 1,
-   "gain_1d": 0,
-   "gain_7d": 12,
-   "likes_per_day": 3.68,
+   "gain_1d": 1,
+   "gain_7d": 4,
+   "likes_per_day": 3.55,
    "band": "朝 5-11時"
   },
   {
@@ -637,11 +667,11 @@
     "【🎮 制作ゲーム一覧】",
     "開発・制作 / DEVELOPMENT"
    ],
-   "likes": 43,
+   "likes": 44,
    "comments": 0,
-   "gain_1d": 0,
+   "gain_1d": 1,
    "gain_7d": 2,
-   "likes_per_day": 2.15,
+   "likes_per_day": 2.1,
    "band": "朝 5-11時"
   },
   {
@@ -659,8 +689,8 @@
    "likes": 30,
    "comments": 2,
    "gain_1d": 0,
-   "gain_7d": 3,
-   "likes_per_day": 1.43,
+   "gain_7d": 2,
+   "likes_per_day": 1.36,
    "band": "朝 5-11時"
   },
   {
@@ -678,8 +708,8 @@
    "likes": 50,
    "comments": 6,
    "gain_1d": 0,
-   "gain_7d": 4,
-   "likes_per_day": 2.27,
+   "gain_7d": 3,
+   "likes_per_day": 2.17,
    "band": "朝 5-11時"
   },
   {
@@ -697,8 +727,8 @@
    "likes": 82,
    "comments": 3,
    "gain_1d": 0,
-   "gain_7d": 3,
-   "likes_per_day": 3.28,
+   "gain_7d": 1,
+   "likes_per_day": 3.15,
    "band": "朝 5-11時"
   },
   {
@@ -717,7 +747,7 @@
    "comments": 6,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 2.81,
+   "likes_per_day": 2.7,
    "band": "朝 5-11時"
   },
   {
@@ -732,11 +762,11 @@
    "magazines": [
     "イベント・日常 / EVENT"
    ],
-   "likes": 21,
+   "likes": 22,
    "comments": 0,
-   "gain_1d": 0,
-   "gain_7d": 0,
-   "likes_per_day": 0.78,
+   "gain_1d": 1,
+   "gain_7d": 1,
+   "likes_per_day": 0.79,
    "band": "朝 5-11時"
   },
   {
@@ -755,7 +785,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.31,
+   "likes_per_day": 1.27,
    "band": "昼 11-17時"
   },
   {
@@ -774,7 +804,7 @@
    "comments": 1,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.55,
+   "likes_per_day": 1.5,
    "band": "朝 5-11時"
   },
   {
@@ -793,7 +823,7 @@
    "comments": 4,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 1.86,
+   "likes_per_day": 1.81,
    "band": "昼 11-17時"
   },
   {
@@ -812,7 +842,7 @@
    "comments": 10,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 2.34,
+   "likes_per_day": 2.29,
    "band": "朝 5-11時"
   },
   {
@@ -829,9 +859,9 @@
    ],
    "likes": 95,
    "comments": 11,
-   "gain_1d": 2,
+   "gain_1d": 0,
    "gain_7d": 2,
-   "likes_per_day": 1.98,
+   "likes_per_day": 1.94,
    "band": "昼 11-17時"
   },
   {
@@ -850,7 +880,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.9,
+   "likes_per_day": 0.89,
    "band": "朝 5-11時"
   },
   {
@@ -869,7 +899,7 @@
    "comments": 1,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.53,
+   "likes_per_day": 0.52,
    "band": "朝 5-11時"
   },
   {
@@ -884,10 +914,10 @@
    "magazines": [
     "開発・制作 / DEVELOPMENT"
    ],
-   "likes": 37,
+   "likes": 38,
    "comments": 2,
-   "gain_1d": 0,
-   "gain_7d": 0,
+   "gain_1d": 1,
+   "gain_7d": 1,
    "likes_per_day": 0.69,
    "band": "朝 5-11時"
   },
@@ -907,7 +937,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.55,
+   "likes_per_day": 0.54,
    "band": "朝 5-11時"
   },
   {
@@ -926,7 +956,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": -1,
-   "likes_per_day": 0.54,
+   "likes_per_day": 0.53,
    "band": "朝 5-11時"
   },
   {
@@ -945,7 +975,7 @@
    "comments": 8,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.7,
+   "likes_per_day": 0.69,
    "band": "朝 5-11時"
   },
   {
@@ -964,7 +994,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.44,
+   "likes_per_day": 0.43,
    "band": "昼 11-17時"
   },
   {
@@ -983,7 +1013,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.45,
+   "likes_per_day": 0.44,
    "band": "朝 5-11時"
   },
   {
@@ -1002,7 +1032,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": -1,
-   "likes_per_day": 0.36,
+   "likes_per_day": 0.35,
    "band": "深夜 22-5時"
   },
   {
@@ -1042,7 +1072,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.51,
+   "likes_per_day": 0.5,
    "band": "深夜 22-5時"
   },
   {
@@ -1140,7 +1170,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.54,
+   "likes_per_day": 0.53,
    "band": "朝 5-11時"
   },
   {
@@ -1159,7 +1189,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.34,
+   "likes_per_day": 0.33,
    "band": "朝 5-11時"
   },
   {
@@ -1178,7 +1208,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 1,
-   "likes_per_day": 0.42,
+   "likes_per_day": 0.41,
    "band": "朝 5-11時"
   },
   {
@@ -1235,7 +1265,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.74,
+   "likes_per_day": 0.73,
    "band": "昼 11-17時"
   },
   {
@@ -1292,7 +1322,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": -1,
-   "likes_per_day": 0.51,
+   "likes_per_day": 0.5,
    "band": "昼 11-17時"
   },
   {
@@ -1369,7 +1399,7 @@
    "comments": 2,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.22,
+   "likes_per_day": 0.21,
    "band": "朝 5-11時"
   },
   {
@@ -1407,7 +1437,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.3,
+   "likes_per_day": 0.29,
    "band": "朝 5-11時"
   },
   {
@@ -1426,7 +1456,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.44,
+   "likes_per_day": 0.43,
    "band": "朝 5-11時"
   },
   {
@@ -1444,8 +1474,8 @@
    "likes": 63,
    "comments": 0,
    "gain_1d": 0,
-   "gain_7d": -1,
-   "likes_per_day": 0.76,
+   "gain_7d": 0,
+   "likes_per_day": 0.75,
    "band": "昼 11-17時"
   },
   {
@@ -1484,7 +1514,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.81,
+   "likes_per_day": 0.8,
    "band": "昼 11-17時"
   },
   {
@@ -1522,7 +1552,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.2,
+   "likes_per_day": 0.19,
    "band": "深夜 22-5時"
   },
   {
@@ -1541,7 +1571,7 @@
    "comments": 4,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 1.51,
+   "likes_per_day": 1.49,
    "band": "深夜 22-5時"
   },
   {
@@ -1693,7 +1723,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.33,
+   "likes_per_day": 0.32,
    "band": "朝 5-11時"
   },
   {
@@ -1769,7 +1799,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.27,
+   "likes_per_day": 0.26,
    "band": "朝 5-11時"
   },
   {
@@ -1978,7 +2008,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.16,
+   "likes_per_day": 0.15,
    "band": "昼 11-17時"
   },
   {
@@ -2116,7 +2146,7 @@
   },
   {
    "key": "n60d0d4f4c548",
-   "title": "「なぜ人は行動できないのか？行動力が強みだと自負する私の考え方」 はる日記#206",
+   "title": "なぜ人は行動できないのか？行動力が強みだと自負する私の考え方 はる日記#206",
    "url": "https://note.com/ha_03ru_01/n/n60d0d4f4c548",
    "published_at": "2026-08-12 10:18",
    "weekday": "水",
@@ -2130,12 +2160,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.18,
+   "likes_per_day": 0.17,
    "band": "朝 5-11時"
   },
   {
    "key": "n38cc5b6b649e",
-   "title": "「ししとう開発進捗 : 新キャラ追加・AI対戦のアップデート・オンライン実装への挑戦」 はる日記#205",
+   "title": "ししとう開発進捗 : 新キャラ追加・AI対戦のアップデート・オンライン実装への挑戦 はる日記#205",
    "url": "https://note.com/ha_03ru_01/n/n38cc5b6b649e",
    "published_at": "2026-08-11 09:54",
    "weekday": "火",
@@ -2154,7 +2184,7 @@
   },
   {
    "key": "n98ef6b077cdd",
-   "title": "「なぜAIの作ったものはAIっぽいのか？」 はる日記#204",
+   "title": "なぜAIの作ったものはAIっぽいのか？ はる日記#204",
    "url": "https://note.com/ha_03ru_01/n/n98ef6b077cdd",
    "published_at": "2026-08-10 07:12",
    "weekday": "月",
@@ -2168,12 +2198,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.17,
+   "likes_per_day": 0.16,
    "band": "朝 5-11時"
   },
   {
    "key": "n4335c0b7782d",
-   "title": "「unity1week\"しろ\" おすすめ作品まとめ！実際に遊んで面白かったゲームを紹介」 はる日記#203",
+   "title": "unity1week\"しろ\" おすすめ作品まとめ！実際に遊んで面白かったゲームを紹介 はる日記#203",
    "url": "https://note.com/ha_03ru_01/n/n4335c0b7782d",
    "published_at": "2026-08-09 07:17",
    "weekday": "日",
@@ -2192,7 +2222,7 @@
   },
   {
    "key": "n7ec79a80c3af",
-   "title": "「【ししとう開発進捗】AIレートランキング・新キャラ・UI改善を実装！」 はる日記#202",
+   "title": "【ししとう開発進捗】AIレートランキング・新キャラ・UI改善を実装！ はる日記#202",
    "url": "https://note.com/ha_03ru_01/n/n7ec79a80c3af",
    "published_at": "2026-08-08 08:58",
    "weekday": "土",
@@ -2211,7 +2241,7 @@
   },
   {
    "key": "n909e62571a52",
-   "title": "「ゲーム制作のモチベーションはどう保っていますか？20本以上ゲームを完成させて気づいたこと」 はる日記#201",
+   "title": "ゲーム制作のモチベーションはどう保っていますか？20本以上ゲームを完成させて気づいたこと はる日記#201",
    "url": "https://note.com/ha_03ru_01/n/n909e62571a52",
    "published_at": "2026-08-07 08:52",
    "weekday": "金",
@@ -2230,7 +2260,7 @@
   },
   {
    "key": "ne8ab4fb0198c",
-   "title": "「ししとう 紹介動画が公開されます！」 はる日記#200 ",
+   "title": "ししとう 紹介動画が公開されます！ はる日記#200 ",
    "url": "https://note.com/ha_03ru_01/n/ne8ab4fb0198c",
    "published_at": "2026-08-06 08:33",
    "weekday": "木",
@@ -2249,7 +2279,7 @@
   },
   {
    "key": "n7cb8e6619480",
-   "title": "「【ししとう開発】キャラクターの個性を強化！全キャラトレイル演出追加＆タイトル演出をアップデート！」 はる日記#199",
+   "title": "【ししとう開発】キャラクターの個性を強化！全キャラトレイル演出追加＆タイトル演出をアップデート！ はる日記#199",
    "url": "https://note.com/ha_03ru_01/n/n7cb8e6619480",
    "published_at": "2026-08-05 07:10",
    "weekday": "水",
@@ -2268,7 +2298,7 @@
   },
   {
    "key": "n60b38e2989c6",
-   "title": "「個人ゲーム開発って本当にそんなにお金がかかるのか？」 はる日記#198",
+   "title": "個人ゲーム開発って本当にそんなにお金がかかるのか？ はる日記#198",
    "url": "https://note.com/ha_03ru_01/n/n60b38e2989c6",
    "published_at": "2026-08-04 07:52",
    "weekday": "火",
@@ -2282,12 +2312,12 @@
    "comments": 5,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.35,
+   "likes_per_day": 0.34,
    "band": "朝 5-11時"
   },
   {
    "key": "n2df99d97e785",
-   "title": "「インディーゲーム開発者こそ知っておきたい\"狩野モデル\"という考え方」 はる日記#197",
+   "title": "インディーゲーム開発者こそ知っておきたい\"狩野モデル\"という考え方 はる日記#197",
    "url": "https://note.com/ha_03ru_01/n/n2df99d97e785",
    "published_at": "2026-08-03 09:25",
    "weekday": "月",
@@ -2326,7 +2356,7 @@
   },
   {
    "key": "n35f4d9e64065",
-   "title": "「能力は持っているだけでは意味がない。大切なのは\"使う場所\"と\"組み合わせ\"」 はる日記#195",
+   "title": "能力は持っているだけでは意味がない。大切なのは\"使う場所\"と\"組み合わせ\" はる日記#195",
    "url": "https://note.com/ha_03ru_01/n/n35f4d9e64065",
    "published_at": "2026-08-01 08:46",
    "weekday": "土",
@@ -2345,7 +2375,7 @@
   },
   {
    "key": "n9fc4bb2c28e7",
-   "title": "「\"ししとう\"継続開発報告｜AI対戦・新キャラクター追加！」 はる日記#194",
+   "title": "\"ししとう\"継続開発報告｜AI対戦・新キャラクター追加！ はる日記#194",
    "url": "https://note.com/ha_03ru_01/n/n9fc4bb2c28e7",
    "published_at": "2026-07-31 05:56",
    "weekday": "金",
@@ -2384,7 +2414,7 @@
   },
   {
    "key": "n3f1b6a658e30",
-   "title": "「unity1week 2日目進捗」 はる日記#192",
+   "title": "unity1week 2日目進捗 はる日記#192",
    "url": "https://note.com/ha_03ru_01/n/n3f1b6a658e30",
    "published_at": "2026-07-29 07:55",
    "weekday": "水",
@@ -2403,7 +2433,7 @@
   },
   {
    "key": "n737ec6be978d",
-   "title": "「ゲーム開発は\"作る\"より\"直す\"時間のほうが長い」 はる日記#191",
+   "title": "ゲーム開発は\"作る\"より\"直す\"時間のほうが長い はる日記#191",
    "url": "https://note.com/ha_03ru_01/n/n737ec6be978d",
    "published_at": "2026-07-28 09:39",
    "weekday": "火",
@@ -2417,12 +2447,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.24,
+   "likes_per_day": 0.23,
    "band": "朝 5-11時"
   },
   {
    "key": "n48df44d573c5",
-   "title": "「unity1week\"しろ\"に参加します！」 はる日記#190",
+   "title": "unity1week\"しろ\"に参加します！ はる日記#190",
    "url": "https://note.com/ha_03ru_01/n/n48df44d573c5",
    "published_at": "2026-07-27 04:58",
    "weekday": "月",
@@ -2441,7 +2471,7 @@
   },
   {
    "key": "n756abe76a753",
-   "title": "「ゲーム業界を目指す学生が、開発で本当に意識すべきこと」 はる日記#189",
+   "title": "ゲーム業界を目指す学生が、開発で本当に意識すべきこと はる日記#189",
    "url": "https://note.com/ha_03ru_01/n/n756abe76a753",
    "published_at": "2026-07-26 09:50",
    "weekday": "日",
@@ -2460,7 +2490,7 @@
   },
   {
    "key": "n57a6b930d380",
-   "title": "「ゲームジャムにおいて大切なのは\"削る\"こと」 はる日記#188",
+   "title": "ゲームジャムにおいて大切なのは\"削る\"こと はる日記#188",
    "url": "https://note.com/ha_03ru_01/n/n57a6b930d380",
    "published_at": "2026-07-25 08:38",
    "weekday": "土",
@@ -2474,12 +2504,12 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.2,
+   "likes_per_day": 0.19,
    "band": "朝 5-11時"
   },
   {
    "key": "n8e6cd286cfa8",
-   "title": "「ただの村人ですが、魔王倒します。」 はる日記#187",
+   "title": "ただの村人ですが、魔王倒します。 はる日記#187",
    "url": "https://note.com/ha_03ru_01/n/n8e6cd286cfa8",
    "published_at": "2026-07-24 08:33",
    "weekday": "金",
@@ -2499,7 +2529,7 @@
   },
   {
    "key": "n40f1c957e3db",
-   "title": "「A Game About Feeding A Black Hole 全実績解除」 はる日記#186",
+   "title": "A Game About Feeding A Black Hole 全実績解除 はる日記#186",
    "url": "https://note.com/ha_03ru_01/n/n40f1c957e3db",
    "published_at": "2026-07-23 09:18",
    "weekday": "木",
@@ -2518,7 +2548,7 @@
   },
   {
    "key": "n205b09ee1b0e",
-   "title": "「ししとう ゲームジャム作品」 はる日記#185",
+   "title": "ししとう ゲームジャム作品 はる日記#185",
    "url": "https://note.com/ha_03ru_01/n/n205b09ee1b0e",
    "published_at": "2026-07-22 08:42",
    "weekday": "水",
@@ -2537,7 +2567,7 @@
   },
   {
    "key": "n9106ce33a35f",
-   "title": "「学生チーム対抗ゲームジャム2026 最終日」 はる日記#184",
+   "title": "学生チーム対抗ゲームジャム2026 最終日 はる日記#184",
    "url": "https://note.com/ha_03ru_01/n/n9106ce33a35f",
    "published_at": "2026-07-21 09:49",
    "weekday": "火",
@@ -2556,7 +2586,7 @@
   },
   {
    "key": "n403490f6feaf",
-   "title": "「学生チーム対抗ゲームジャム2026 2日目」 はる日記#183",
+   "title": "学生チーム対抗ゲームジャム2026 2日目 はる日記#183",
    "url": "https://note.com/ha_03ru_01/n/n403490f6feaf",
    "published_at": "2026-07-20 08:28",
    "weekday": "月",
@@ -2575,7 +2605,7 @@
   },
   {
    "key": "n9dd5afcd1bb9",
-   "title": "「学生チーム対抗ゲームジャム2026 1日目のまとめ」 はる日記#182",
+   "title": "学生チーム対抗ゲームジャム2026 1日目のまとめ はる日記#182",
    "url": "https://note.com/ha_03ru_01/n/n9dd5afcd1bb9",
    "published_at": "2026-07-19 09:03",
    "weekday": "日",
@@ -2594,7 +2624,7 @@
   },
   {
    "key": "n358d196345ab",
-   "title": "「ポートフォリオをリニューアルしました。ゲーム風デザインから白基調のシンプルなデザインへ」 はる日記#181",
+   "title": "ポートフォリオをリニューアルしました。ゲーム風デザインから白基調のシンプルなデザインへ はる日記#181",
    "url": "https://note.com/ha_03ru_01/n/n358d196345ab",
    "published_at": "2026-07-18 08:48",
    "weekday": "土",
@@ -2779,7 +2809,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.26,
+   "likes_per_day": 0.25,
    "band": "昼 11-17時"
   },
   {
@@ -3008,11 +3038,11 @@
     "就活・成長 / CAREER",
     "イベント・日常 / EVENT"
    ],
-   "likes": 399,
+   "likes": 405,
    "comments": 36,
-   "gain_1d": 1,
-   "gain_7d": 18,
-   "likes_per_day": 2.33,
+   "gain_1d": 6,
+   "gain_7d": 19,
+   "likes_per_day": 2.35,
    "band": "昼 11-17時"
   },
   {
@@ -4205,7 +4235,7 @@
    "comments": 0,
    "gain_1d": 0,
    "gain_7d": 0,
-   "likes_per_day": 0.03,
+   "likes_per_day": 0.02,
    "band": "朝 5-11時"
   },
   {
